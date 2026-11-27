@@ -1,0 +1,19 @@
+# Maven build files
+target/
+
+# Java compiled files
+*.class
+
+# Local database
+knowledgevault.db
+knowledgevault.db-journal
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
